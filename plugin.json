@@ -1,0 +1,17 @@
+{
+  "name": "gro-linkedin-b2b-paid-pipeline",
+  "displayName": "Account-Based LinkedIn Ads Targeting and Pipeline Attribution (Nhắm mục tiêu LinkedIn Ads theo tài khoản và đo lường Pipeline B2B)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/gro-linkedin-b2b-paid-pipeline",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Account-Based LinkedIn Ads Targeting and Pipeline Attribution | Nhắm mục tiêu LinkedIn Ads theo tài khoản và đo lường Pipeline B2B - Triển khai chiến dịch LinkedIn Ads theo tài khoản",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply gro-linkedin-b2b-paid-pipeline (Nhắm mục tiêu LinkedIn Ads theo tài khoản và đo lường Pipeline B2B) to my current task",
+    "Validate inputs and checklist for gro-linkedin-b2b-paid-pipeline"
+  ]
+}
